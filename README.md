@@ -4,11 +4,11 @@
   <img src="https://user-images.githubusercontent.com/18350557/176309783-0785949b-9127-417c-8b55-ab5a4333674e.gif" width="60" alt="Wave" />
 </p>
 
-<h3 align="center">Frontend Software Engineer · Guatemala 🇬🇹</h3>
+<h3 align="center">Full Stack Software Engineer · Guatemala 🇬🇹</h3>
 
 <p align="center">
-  I build clean, responsive and user-friendly interfaces with React and Next.js.<br/>
-  Passionate about web development, always exploring new tools and improving my craft.
+  I build web applications end to end: clean, responsive interfaces with React and Next.js, and APIs with NestJS and PostgreSQL.<br/>
+  Frontend-focused, passionate about solid architecture and shipping stable products to production.
 </p>
 
 <p align="center">
@@ -28,10 +28,11 @@
 ## 🚀 About me
 
 - 🌍 Based in Guatemala
-- 💻 Focused on building modern user interfaces with React and Next.js
+- 💻 Full Stack Engineer with a frontend focus: React, Next.js and TypeScript on the client, NestJS and PostgreSQL on the server
+- 🧱 Lead frontend architecture, define code standards and review pull requests for my team
 - 📱 Building mobile apps with React Native and Expo
 - 🤝 Open to collaborating on websites and apps
-- 🎯 Looking for opportunities as a Front-End Developer
+- 🎯 Looking for opportunities as a Full Stack Developer
 
 ---
 
@@ -47,6 +48,17 @@
   <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
   <img src="https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React Native" />
   <img src="https://img.shields.io/badge/Expo-000020?style=for-the-badge&logo=expo&logoColor=white" alt="Expo" />
+</p>
+
+### ⚙️ Backend
+
+<p align="left">
+  <img src="https://img.shields.io/badge/NestJS-E0234E?style=for-the-badge&logo=nestjs&logoColor=white" alt="NestJS" />
+  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js" />
+  <img src="https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white" alt="Express" />
+  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL" />
+  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge" alt="SQL" />
+  <img src="https://img.shields.io/badge/REST_APIs-009688?style=for-the-badge" alt="REST APIs" />
 </p>
 
 ### 🗂️ State & Data
@@ -67,9 +79,17 @@
   <img src="https://img.shields.io/badge/Responsive_Design-4CAF50?style=for-the-badge" alt="Responsive Design" />
 </p>
 
-### 🔍 Observability & Tools
+### 🧪 Testing
 
 <p align="left">
+  <img src="https://img.shields.io/badge/Jest-C21325?style=for-the-badge&logo=jest&logoColor=white" alt="Jest" />
+  <img src="https://img.shields.io/badge/React_Testing_Library-E33332?style=for-the-badge&logo=testinglibrary&logoColor=white" alt="React Testing Library" />
+</p>
+
+### ☁️ Cloud, Observability & Tools
+
+<p align="left">
+  <img src="https://img.shields.io/badge/AWS_Serverless-FF9900?style=for-the-badge" alt="AWS Serverless" />
   <img src="https://img.shields.io/badge/Sentry-362D59?style=for-the-badge&logo=sentry&logoColor=white" alt="Sentry" />
   <img src="https://img.shields.io/badge/GrowthBook-3B82F6?style=for-the-badge" alt="GrowthBook" />
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
@@ -83,5 +103,5 @@
 
 ## 🤝 Let's connect
 
-Interested in working together or just want to chat about front-end? Feel free to reach out at
+Interested in working together or just want to chat about full stack development? Feel free to reach out at
 **[rrodasestuardo2004@gmail.com](mailto:rrodasestuardo2004@gmail.com)**.
